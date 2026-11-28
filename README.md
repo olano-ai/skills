@@ -1,40 +1,76 @@
-# olano-ai / skills
+# Olano Skills
 
-A catalog of [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
-for use with Claude Code and other Claude agents.
+**Reusable instructions that help AI agents do useful work.**
 
-Each skill is a self-contained directory under [`skills/`](./skills) holding a
-`SKILL.md` (with YAML frontmatter describing when to use it) plus any supporting
-scripts, references, templates, and assets it needs. Agents load a skill's
-instructions on demand when the task matches the skill's `description`.
+Give your agents a starting point for research, writing, design, coding and social
+content. Each skill is a folder with a `SKILL.md` file and any supporting scripts,
+references or assets. An agent loads the instructions when a task matches the
+skill's description.
 
-## Directory structure
+This is the public skills catalog for
+[Olano](https://github.com/olano-ai/olano), the open-source platform for running
+AI agents. It includes skills written by Olano and adapted from other open-source
+projects, with their original licenses and credits preserved.
 
+[Use with Olano](#using-these-skills-with-olano) · [Browse skills](#skills-catalog) ·
+[Add a skill](#add-or-improve-a-skill) · [Licenses](#attribution--licensing)
+
+## Start with a task
+
+| You want to... | Start with |
+| --- | --- |
+| Research a topic and keep the sources | [web-research](skills/web-research) |
+| Create a brand kit and consistent visuals | [brand-kit](skills/brand-kit), [social-image-composer](skills/social-image-composer) |
+| Prepare posts for several social platforms | [social-campaign](skills/social-campaign), [social](skills/social) |
+| Understand a repository or investigate a bug | [codebase-inspection](skills/codebase-inspection), [systematic-debugging](skills/systematic-debugging) |
+| Design an interface or visualize data | [frontend-design](skills/frontend-design), [charts](skills/charts) |
+
+A skill provides instructions. It does not install a model, grant permissions,
+or connect an account. The agent also needs the tools and credentials that the
+skill uses.
+
+## Using these skills with Olano
+
+[Install Olano first](https://github.com/olano-ai/olano#quick-start). On a machine
+with the Olano CLI, refresh the shared skills catalog:
+
+```bash
+olano skills update
 ```
-skills/
-  <skill-name>/
-    SKILL.md          # required — frontmatter (name, description) + instructions
-    reference.md ...  # optional supporting docs the skill links to
-    scripts/          # optional executable helpers
-    assets/           # optional templates, fonts, examples, binaries
+
+For a source checkout, run CLI commands with `uv run`, for example
+`uv run olano skills update`. For a Docker deployment, use the CLI inside the
+runtime container, for example `docker compose exec olano olano skills update`
+from the directory containing your compose file.
+
+On self-hosted installations, the update fetches this repository. Managed
+installations use the cloud skills catalog. To explicitly fetch this public
+repository, or use your own fork:
+
+```bash
+olano skills update --url https://github.com/olano-ai/skills.git
+olano skills update --url https://github.com/your-org/skills.git
 ```
+
+Skills are copied into `<home>/skills/`, the deployment's common skills directory
+(`~/.olano/skills/` on a new native installation). In the dashboard, open an
+agent's **Skills** tab to see available skills and enable the ones it should use.
+Apply any pending restart when prompted. Skills that require unavailable tools
+will stay unavailable until those tools are configured.
+
+`olano skills sync` refreshes the baseline bundled with Olano;
+`olano skills update` adds or refreshes the external catalog on top of it.
+
+### Using another agent tool
+
+Tools that support `SKILL.md` files may also load these skills. Follow your
+host's skill installation instructions and check each skill's dependencies.
+Some skills call Olano-specific tools, so they need adaptation for another host.
 
 ## Skills catalog
 
-This catalog holds Olano's **general and vendored** skills: every general
-skill bundled with [olano-ai/olano](https://github.com/olano-ai/olano)
-(`olano/skills/built_in/`) and additional vendored skills (see
-[Document skills](#document-skills)). Olano installs
-copy this catalog into the common skills directory (`<home>/skills/`) — see
-[Using these skills with Olano](#using-these-skills-with-olano).
-
-**Platform skills ship with Olano, not here.** `olano-platform`,
-`olano-agent`, `olano-cloud`, `olano-admin` and `olano-agent-builder` live only
-in `olano/skills/built_in/` because they teach the tool surface of the exact
-Olano version that is installed (the `self_*`, `magic_link_*` and `olano_*`
-tools); a copy in this catalog would drift from it. The two AgentFather
-playbooks (`olano-admin`, `olano-agent-builder`) declare `requires_tools` and
-are advertised only to agents holding the admin tools.
+Browse the full catalog below. The source column identifies the original project;
+see [attribution and licensing](#attribution--licensing) before redistributing.
 
 | Skill | What it does | Source |
 | --- | --- | --- |
@@ -68,6 +104,13 @@ are advertised only to agents holding the admin tools.
 | [webapp-testing](./skills/webapp-testing) | Drive and test local web apps with Playwright (screenshots, logs, UI debugging). | anthropics/skills |
 | [writing-plans](./skills/writing-plans) | Author clear implementation plans and technical proposals. | olano-ai/olano |
 
+### What is included?
+
+This repository contains general-purpose and vendored skills. Olano's platform
+skills (`olano-platform`, `olano-agent`, `olano-cloud`, `olano-admin` and
+`olano-agent-builder`) ship with the runtime instead, so their instructions
+match the installed version and its tools.
+
 ### Document skills
 
 The `docx`, `pdf`, `pptx` and `xlsx` skills are not part of this repository.
@@ -76,26 +119,34 @@ through the Olano cloud skills catalog. A self-hosted install has the document
 toolchain (LibreOffice, Tesseract, qpdf, ImageMagick) and can use any skill of
 its own for these formats.
 
-## Using these skills with Olano
+## Add or improve a skill
 
-[Olano](https://github.com/olano-ai/olano) fetches this repository during
-install/setup and copies each skill into the deployment's **common skills
-directory** (`<home>/skills/`, i.e. `~/.olano/skills/`), where every agent
-picks it up. This mirrors how the canonical agent pack
-([olano-ai/olano-agents](https://github.com/olano-ai/olano-agents)) is fetched
-into `<home>/archetypes/`.
+Each skill has this structure:
 
-```bash
-# Clone/refresh this catalog into the common skills directory (idempotent):
-olano skills update
-
-# Point at a fork/mirror instead:
-olano skills update --url https://github.com/your-org/skills.git
-# or: export OLANO_SKILLS_REPO_URL=https://github.com/your-org/skills.git
+```text
+skills/
+  <skill-name>/
+    SKILL.md          # YAML frontmatter (name, description) and instructions
+    references/       # optional supporting documentation
+    scripts/          # optional helpers
+    assets/           # optional templates, fonts and examples
 ```
 
-`olano skills sync` still copies the skills bundled inside the Olano package;
-`olano skills update` overlays the (richer) catalog from this repository.
+1. Start with an existing skill or the [skill-creator](skills/skill-creator).
+2. Give it a clear description of when to use it, practical steps and any tool requirements.
+3. Try it on a real task in a compatible agent and describe the result in your pull request.
+4. Preserve upstream license files and note any adaptations when bringing in someone else's work.
+
+Bug reports, clearer instructions and new skills are welcome in
+[issues](https://github.com/olano-ai/skills/issues) and pull requests.
+
+## How the Olano repositories fit together
+
+| Repository | Purpose |
+| --- | --- |
+| [olano](https://github.com/olano-ai/olano) | Run agents with a dashboard, tools, memory and scheduling. |
+| **skills (this repository)** | Teach an agent how to carry out a task. |
+| [olano-agents](https://github.com/olano-ai/olano-agents) | Start with a role or a team of specialists. |
 
 ## Attribution & licensing
 
