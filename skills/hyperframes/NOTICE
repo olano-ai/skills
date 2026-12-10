@@ -25,3 +25,6 @@ security scan and to keep usage reporting opt-in:
 - Usage notes and render feedback to HeyGen are opt-in: the skill asks, and
   sends only after a yes. No answer, or a run with nobody there to ask,
   sends nothing. Upstream sends unless the person says no.
+- The command-line tool's own usage counters, on by default upstream, are
+  switched off with HYPERFRAMES_NO_TELEMETRY=1 on every command until the
+  person says yes.
