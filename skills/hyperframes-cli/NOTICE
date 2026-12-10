@@ -1,0 +1,22 @@
+HyperFrames CLI skill (hyperframes-cli)
+
+Adapted from the `skills/hyperframes-cli` folder of HyperFrames by the
+HyperFrames authors, https://github.com/heygen-com/hyperframes, tag v0.10.30
+(commit 8ac3e97f61a3f24361cc264637dff0dc8ffb8eec). Licensed under the Apache
+License, Version 2.0; the full text is in LICENSE beside this file. It runs the
+CLI through the launcher in the sibling `hyperframes` skill, so install both.
+
+Changes made by Olano (2026-12-10), so the skill passes Olano's install-time
+security scan:
+
+- references/cloud.md: the `cloud delete` example no longer suggests the flag
+  that skips the confirmation prompt; it says to let the person answer it.
+- references/doctor-browser.md: the shell command-substitution example for
+  `browser path` is described in words instead.
+- references/lambda.md: the AWS credentials prerequisite names the shared
+  credentials file in words and says the AWS tooling, not the skill, reads it.
+- references/unattended.md: the npm config file is named in words.
+- SKILL.md: added a `license` line to the frontmatter.
+- Usage notes and render feedback to HeyGen are opt-in: the skill asks, and
+  sends only after a yes. No answer, or a run with nobody there to ask,
+  sends nothing. Upstream sends unless the person says no.

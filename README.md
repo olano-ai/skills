@@ -85,6 +85,8 @@ see [attribution and licensing](#attribution--licensing) before redistributing.
 | [doc-coauthoring](./skills/doc-coauthoring) | Structured workflow for co-authoring docs, proposals, specs, and decision docs. | anthropics/skills |
 | [frontend-design](./skills/frontend-design) | Aesthetic direction, typography, and distinctive UI choices when building or reshaping a UI. | anthropics/skills |
 | [github-pr-workflow](./skills/github-pr-workflow) | End-to-end GitHub PR creation, review, and merge workflow. | olano-ai/olano |
+| [hyperframes](./skills/hyperframes) | Make, edit and render videos as HTML with HyperFrames: the render contract, the work loop and what each kind of video needs. | heygen-com/hyperframes |
+| [hyperframes-cli](./skills/hyperframes-cli) | Command reference for the HyperFrames CLI (init, check, preview, render, cloud and Lambda renders); install it with `hyperframes`. | heygen-com/hyperframes |
 | [image](./skills/image) | Umbrella skill for every kind of image — routes each request to `image_generate`, `render_html_image`, a diagram, a chart or `canvas-design`, then prompting, QA and delivery rules for generated pictures. | coreyhaines31/marketingskills |
 | [internal-comms](./skills/internal-comms) | Write internal communications (status reports, leadership updates, newsletters, FAQs). | anthropics/skills |
 | [mcp-builder](./skills/mcp-builder) | Build an MCP server to connect a platform, API or internal system that has no existing integration. | anthropics/skills |
@@ -99,6 +101,7 @@ see [attribution and licensing](#attribution--licensing) before redistributing.
 | [systematic-debugging](./skills/systematic-debugging) | Step-by-step debugging recipe for isolating and fixing bugs. | olano-ai/olano |
 | [test-driven-development](./skills/test-driven-development) | Red-green-refactor TDD loop for building reliable, testable code. | olano-ai/olano |
 | [theme-factory](./skills/theme-factory) | Apply one of 10 preset themes (colors/fonts) to artifacts, or generate a new theme. | anthropics/skills |
+| [ui-ux-pro-max](./skills/ui-ux-pro-max) | Searchable UI/UX guidance: styles, palettes, font pairings, UX rules and per-stack advice, plus a design-system generator. | nextlevelbuilder/ui-ux-pro-max-skill |
 | [web-artifacts-builder](./skills/web-artifacts-builder) | Build elaborate multi-component claude.ai HTML artifacts (React, Tailwind, shadcn/ui). | anthropics/skills |
 | [web-research](./skills/web-research) | Fetch, summarize, and cite web content for answering questions. | olano-ai/olano |
 | [webapp-testing](./skills/webapp-testing) | Drive and test local web apps with Playwright (screenshots, logs, UI debugging). | anthropics/skills |
@@ -167,6 +170,15 @@ These skills are vendored from their upstream projects. Please observe each sour
 - **coreyhaines31/marketingskills** — <https://github.com/coreyhaines31/marketingskills>.
   The `product-marketing`, `social` and `image` skills are MIT licensed
   (© 2025 Corey Haines); each ships the MIT license text as its own `LICENSE`.
+- **heygen-com/hyperframes**: <https://github.com/heygen-com/hyperframes>. The
+  `hyperframes` and `hyperframes-cli` skills are adapted from tag v0.10.30
+  (Apache-2.0); each ships the licence text as `LICENSE` and lists Olano's
+  changes in `NOTICE`. The `code-editorial` frame preset bundles fonts under the
+  SIL Open Font License 1.1 with their licence files beside them.
+- **nextlevelbuilder/ui-ux-pro-max-skill**: <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>.
+  The `ui-ux-pro-max` skill is adapted from commit 95b29e8, MIT licensed
+  (© 2024 Next Level Builder); it ships the licence text as `LICENSE` and lists
+  Olano's changes in `NOTICE`.
 - **Vega, Vega-Lite and Vega-Embed**: the `charts` skill vendors these
   libraries (BSD-3-Clause); their licence files are kept under
   `skills/charts/assets/vendor/`. The skill's method, references and palette

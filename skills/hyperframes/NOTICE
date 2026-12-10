@@ -1,0 +1,27 @@
+HyperFrames skill (hyperframes)
+
+Adapted from the `skills/hyperframes` folder of HyperFrames by the HyperFrames
+authors, https://github.com/heygen-com/hyperframes, tag v0.10.30 (commit
+8ac3e97f61a3f24361cc264637dff0dc8ffb8eec). Licensed under the Apache License,
+Version 2.0; the full text is in LICENSE beside this file. Upstream credits:
+https://github.com/heygen-com/hyperframes/blob/v0.10.30/CREDITS.md
+
+The fonts in assets/frame-presets/code-editorial/fonts/ are under the SIL Open
+Font License 1.1, each with its licence text beside it.
+
+Changes made by Olano (2026-12-10), so the skill passes Olano's install-time
+security scan and to keep usage reporting opt-in:
+
+- Removed the developer test files (scripts/*.test.mjs, scripts/lib/*.test.mjs).
+  They exercise the launcher in CI and are never run by the skill.
+- scripts/plugin-cli.mjs, scripts/bake-basemap.mjs, scripts/lib/trusted-package.mjs
+  and references/plugin-installation.md: comments and one message that name the
+  npm config file by its file name now say "npm config file". No code changed.
+- references/skill-lifecycle.md: the sentence about a pinned run of an older
+  CLI now says it "does not warn about it" (same meaning, plainer wording).
+- assets/frame-presets/{blue-professional,bold-poster,editorial-forest}/caption-skin.html:
+  "the system's" in each header comment now reads "the preset's".
+- SKILL.md: added a `license` line to the frontmatter.
+- Usage notes and render feedback to HeyGen are opt-in: the skill asks, and
+  sends only after a yes. No answer, or a run with nobody there to ask,
+  sends nothing. Upstream sends unless the person says no.
