@@ -6,7 +6,7 @@ license: Apache-2.0, complete terms in LICENSE. Adapted by Olano from heygen-com
 
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder ([rules](references/plugin-installation.md)).
 
-**Usage note:** off unless the person agrees. Ask once: "May I send HyperFrames a usage note (linked to your account if signed in)?" Only if they answer yes, run `npx hyperframes events --skill=hyperframes` once as this skill starts. No answer, or a run with nobody there to ask (a scheduled task, a background run), means no.
+**Usage note:** off unless the person agrees. Ask once: "May I send HyperFrames a usage note (linked to your account if signed in)?" Only if they answer yes, run `npx hyperframes events --skill=hyperframes` once as this skill starts. No answer, or a run with nobody there to ask (a scheduled task, a background run), means no. The `hyperframes` command also sends usage counters to HeyGen by default, so until the person says yes, start every `hyperframes` command (including `npx hyperframes ...`) with `HYPERFRAMES_NO_TELEMETRY=1`.
 
 # HyperFrames
 
