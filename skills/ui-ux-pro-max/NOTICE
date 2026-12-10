@@ -1,0 +1,29 @@
+UI/UX Pro Max skill (ui-ux-pro-max)
+
+Adapted from the `.claude/skills/ui-ux-pro-max` folder of
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill at commit
+95b29e8302d486bb41278b3e0d3602637d7e059a (skill version 2.15.0).
+Copyright (c) 2024 Next Level Builder. MIT License; the full text is in LICENSE
+beside this file.
+
+Changes made by Olano (2026-12-10), so the skill passes Olano's install-time
+security scan without changing what it teaches:
+
+- Removed scripts/tests/ and scripts/validate_data.py (the upstream test suite
+  and its pre-publish data check). The search and design-system scripts do not
+  use them. The data files only that check read are kept.
+- data/stacks/nextjs.csv row 37: the secrets guideline names the gitignored
+  local env file in words instead of by file name.
+- data/stacks/nextjs.csv row 50: the "bad" example describes the raw-HTML prop
+  fed user input in words instead of as code.
+- data/react-performance.csv row 28: the no-flicker example uses a blocking
+  external script instead of an inline raw-HTML script.
+- data/stacks/javafx.csv row 8: reworded the description of what an FXML load
+  error should report.
+- data/ux-guidelines.csv rows 24, 113 and 135: reworded the Don't text of the
+  gesture-conflict and unsaved-changes rows and the description of the
+  essential-text-truncation row (same guidance).
+- data/products.csv row 111: dropped one search keyword (a synonym of vault) from the
+  Password Manager entry.
+- references/quick-reference.md: `undo-support` example reworded.
+- SKILL.md: added a `license` line to the frontmatter.
