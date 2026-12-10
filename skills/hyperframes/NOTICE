@@ -10,7 +10,7 @@ The fonts in assets/frame-presets/code-editorial/fonts/ are under the SIL Open
 Font License 1.1, each with its licence text beside it.
 
 Changes made by Olano (2026-12-10), so the skill passes Olano's install-time
-security scan without changing what it teaches:
+security scan and to keep usage reporting opt-in:
 
 - Removed the developer test files (scripts/*.test.mjs, scripts/lib/*.test.mjs).
   They exercise the launcher in CI and are never run by the skill.
@@ -22,3 +22,6 @@ security scan without changing what it teaches:
 - assets/frame-presets/{blue-professional,bold-poster,editorial-forest}/caption-skin.html:
   "the system's" in each header comment now reads "the preset's".
 - SKILL.md: added a `license` line to the frontmatter.
+- Usage notes and render feedback to HeyGen are opt-in: the skill asks, and
+  sends only after a yes. No answer, or a run with nobody there to ask,
+  sends nothing. Upstream sends unless the person says no.

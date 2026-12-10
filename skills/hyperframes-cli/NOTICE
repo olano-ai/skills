@@ -17,3 +17,6 @@ security scan:
   credentials file in words and says the AWS tooling, not the skill, reads it.
 - references/unattended.md: the npm config file is named in words.
 - SKILL.md: added a `license` line to the frontmatter.
+- Usage notes and render feedback to HeyGen are opt-in: the skill asks, and
+  sends only after a yes. No answer, or a run with nobody there to ask,
+  sends nothing. Upstream sends unless the person says no.
