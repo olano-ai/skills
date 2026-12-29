@@ -8,10 +8,11 @@
 
 **33 ready-made skills for research, writing, design, coding and social content.**
 
-[![33 skills](https://img.shields.io/badge/skills-33-ff5a26?labelColor=161614)](#skills-catalog)
-[![License MIT](https://img.shields.io/badge/license-MIT-ff5a26?labelColor=161614)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/olano-ai/skills?style=flat&color=ff5a26&labelColor=161614)](https://github.com/olano-ai/skills/stargazers)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-ff5a26?labelColor=161614)](CONTRIBUTING.md)
+[![33 skills](https://img.shields.io/badge/skills-33-2b6cb0?labelColor=161614)](#skills-catalog)
+[![License MIT](https://img.shields.io/badge/license-MIT-2b6cb0?labelColor=161614)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/olano-ai/skills?style=flat&color=2b6cb0&labelColor=161614)](https://github.com/olano-ai/skills/stargazers)
+[![Clones](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Folano-ai%2Folano%2Fstats%2Fskills%2Fbadges%2Fclones.json&color=2b6cb0&labelColor=161614)](#clones)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-2b6cb0?labelColor=161614)](CONTRIBUTING.md)
 
 [**Quick start**](#quick-start) · [**See a result**](#see-a-result) · [**Browse skills**](#skills-catalog) · [**Contribute**](#contributing)
 
@@ -150,6 +151,14 @@ The source column names the original project. Check
   version you installed.
 - **Document skills** (`docx`, `pdf`, `pptx` and `xlsx`) are not open source. Managed deployments get
   them from the Olano cloud catalog.
+
+## Star history
+
+[![Star history chart](https://api.star-history.com/svg?repos=olano-ai/skills&type=Date)](https://star-history.com/#olano-ai/skills&Date)
+
+## Clones
+
+<img src="https://raw.githubusercontent.com/olano-ai/olano/stats/skills/charts/traffic.svg" alt="Cumulative clones for olano-ai/skills since the first recorded day">
 
 ## Contributing
 
