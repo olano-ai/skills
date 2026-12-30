@@ -26,6 +26,15 @@ These skills are vendored from their upstream projects. Please observe each sour
   The `ui-ux-pro-max` skill is adapted from commit 95b29e8, MIT licensed
   (© 2024 Next Level Builder); it ships the licence text as `LICENSE` and lists
   Olano's changes in `NOTICE`.
+- **Aaryan1524/Visualize**: <https://github.com/Aaryan1524/Visualize>. The
+  `visualize` skill is a trimmed copy of commit 7acb74b (version 5.0.0), MIT
+  licensed (© 2026 Aaryan); it ships the licence text as `LICENSE` and lists
+  Olano's changes in `NOTICE`. It bundles fonts under the SIL Open Font License
+  1.1 with their licence files beside them.
+- **mankidev/antialgorithm**: <https://github.com/mankidev/antialgorithm>. The
+  `antialgorithm` skill is adapted from commit 71e13cd, MIT licensed (© 2026
+  mankidev); it ships the licence text as `LICENSE` and lists Olano's changes in
+  `NOTICE`.
 - **Vega, Vega-Lite and Vega-Embed**: the `charts` skill vendors these
   libraries (BSD-3-Clause); their licence files are kept under
   `skills/charts/assets/vendor/`. The skill's method, references and palette
