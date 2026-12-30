@@ -129,7 +129,7 @@ The source column names the original project. Check
 | [brainstorming](skills/brainstorming) | Explore intent, requirements, and design before any creative/build work. | obra/superpowers |
 | [plan](skills/plan) | Structured planning and TDD workflow for non-trivial tasks. | olano-ai/olano |
 | [writing-plans](skills/writing-plans) | Author clear implementation plans and technical proposals. | olano-ai/olano |
-| [codebase-inspection](skills/codebase-inspection) | Systematic repo map and symbol lookup for understanding an unfamiliar codebase. | olano-ai/olano |
+| [codebase-inspection](skills/codebase-inspection) | Map an unfamiliar codebase, find callers by code structure, and change a pattern across many files with ast-grep. | olano-ai/olano |
 | [systematic-debugging](skills/systematic-debugging) | Step-by-step debugging recipe for isolating and fixing bugs. | olano-ai/olano |
 | [test-driven-development](skills/test-driven-development) | Red-green-refactor TDD loop for building reliable, testable code. | olano-ai/olano |
 | [requesting-code-review](skills/requesting-code-review) | Prepare a diff summary and review checklist for an effective code review. | olano-ai/olano |
