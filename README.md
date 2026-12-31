@@ -6,9 +6,9 @@
 
 <div align="center">
 
-**33 ready-made skills for research, writing, design, coding and social content.**
+**35 ready-made skills for research, writing, design, coding and social content.**
 
-[![33 skills](https://img.shields.io/badge/skills-33-2b6cb0?labelColor=161614)](#skills-catalog)
+[![35 skills](https://img.shields.io/badge/skills-35-2b6cb0?labelColor=161614)](#skills-catalog)
 [![License MIT](https://img.shields.io/badge/license-MIT-2b6cb0?labelColor=161614)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/olano-ai/skills?style=flat&color=2b6cb0&labelColor=161614)](https://github.com/olano-ai/skills/stargazers)
 [![Clones](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Folano-ai%2Folano%2Fstats%2Fskills%2Fbadges%2Fclones.json&color=2b6cb0&labelColor=161614)](#clones)
@@ -110,6 +110,7 @@ The source column names the original project. Check
 | [canvas-design](skills/canvas-design) | Create original visual art as `.png`/`.pdf` (posters, designs) with a bundled font library. | anthropics/skills |
 | [architecture-diagram](skills/architecture-diagram) | Generate Mermaid architecture diagrams from code or descriptions. | olano-ai/olano |
 | [slack-gif-creator](skills/slack-gif-creator) | Create animated GIFs optimized for Slack: constraints, validation tools, animation concepts. | anthropics/skills |
+| [visualize](skills/visualize) | Build an interactive, step-by-step 3D lesson that shows how something works, as one offline HTML file with cited sources. Installs about 100 MB on first use. | Aaryan1524/Visualize |
 | [hyperframes](skills/hyperframes) | Make, edit and render videos as HTML with HyperFrames: the render contract, the work loop and what each kind of video needs. | heygen-com/hyperframes |
 | [hyperframes-cli](skills/hyperframes-cli) | Command reference for the HyperFrames CLI (init, check, preview, render, cloud and Lambda renders); install it with `hyperframes`. | heygen-com/hyperframes |
 
@@ -119,6 +120,7 @@ The source column names the original project. Check
 | --- | --- | --- |
 | [frontend-design](skills/frontend-design) | Aesthetic direction, typography, and distinctive UI choices when building or reshaping a UI. | anthropics/skills |
 | [ui-ux-pro-max](skills/ui-ux-pro-max) | Searchable UI/UX guidance: styles, palettes, font pairings, UX rules and per-stack advice, plus a design-system generator. | nextlevelbuilder/ui-ux-pro-max-skill |
+| [antialgorithm](skills/antialgorithm) | Move past the first, most average idea in names, copy, posters and interfaces, with seeds and a check for SVG work. | mankidev/antialgorithm |
 | [theme-factory](skills/theme-factory) | Apply one of 10 preset themes (colors/fonts) to artifacts, or generate a new theme. | anthropics/skills |
 | [web-artifacts-builder](skills/web-artifacts-builder) | Build elaborate multi-component claude.ai HTML artifacts (React, Tailwind, shadcn/ui). | anthropics/skills |
 

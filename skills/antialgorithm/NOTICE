@@ -1,0 +1,20 @@
+antialgorithm skill (antialgorithm)
+
+Adapted from antialgorithm by mankidev,
+https://github.com/mankidev/antialgorithm, commit
+71e13cd50228f9191d941e969ed5cb4b3f952224. Licensed under the MIT License; the full text is in LICENSE beside
+this file.
+
+Changes made by Olano (2026-12-30), so the skill works in an Olano agent's
+workspace:
+
+- scripts/history.py: seeds and moves are kept in .antialgorithm/history.jsonl
+  in the folder the script is run from (the agent's workspace) instead of the
+  home folder. ANTIALGORITHM_HISTORY still chooses another place. The step that
+  copied a history file out of the skill's own folder is gone.
+- SKILL.md and visuals.md: commands name the skill folder as <skill>, because
+  an agent runs them from its workspace. Standing rules point at the brand kit
+  and the agent's own files, the text cleanup skill is named, and visuals.md
+  says how to install what check.py needs. The description is shorter.
+- Left out the documentation site, example images, plugin manifest and
+  scripts/pyproject.toml.

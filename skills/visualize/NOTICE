@@ -1,0 +1,30 @@
+Visualize skill (visualize)
+
+Adapted from Visualize 5.0.0 by Aaryan, https://github.com/Aaryan1524/Visualize,
+commit 7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b. Licensed under
+the MIT License; the full text is in LICENSE beside this file.
+
+The fonts in src/render/fonts/ are under the SIL Open Font License 1.1, each
+with its licence text beside it.
+
+Changes made by Olano (2026-12-30), so the skill fits the catalog's size limits
+and works in an Olano agent's workspace:
+
+- Kept only the lesson builder: starting from an example, evidence checks,
+  the build and the Chrome checks. Left out the gallery, the website, the code
+  review reports, the MCP server, live sessions, plain Studio pages, older
+  renderers, evaluations, tests and most examples.
+- Removed scripts/publish.mjs, which opens public pull requests on the
+  upstream project, and scripts/studio-usage.mjs, which reads the local session
+  logs of another agent. scripts/new-lesson.mjs no longer starts its timer.
+- Removed the narrator (scripts/studio-voice.mjs and the kokoro-js package,
+  about 450 MB). Lessons are silent, with captions. scripts/setup.mjs has no
+  --voice option and scripts/spec.mjs says that a silent lesson is fine.
+- package.json and package-lock.json list only the packages the kept scripts
+  use, at the versions upstream locked.
+- Added scripts/draft-frames.mjs, which lets an image tool photograph each
+  step where there is no Chrome beside the scripts.
+- SKILL.md is rewritten for Olano. The files in references/ are taken from
+  upstream's references/ and docs/, cut to what is kept and renamed:
+  lesson.md is from docs/EXTENDING.md, guided.md from docs/GUIDED.md and
+  checks.md from references/studio-qa.md.
